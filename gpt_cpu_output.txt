@@ -1,0 +1,36 @@
+0.209729 M parameters
+step 0: train loss 4.1959, val loss 4.1962
+step 500: train loss 2.2541, val loss 2.2758
+step 1000: train loss 2.0428, val loss 2.1019
+step 1500: train loss 1.9188, val loss 2.0455
+step 2000: train loss 1.8409, val loss 1.9883
+step 2500: train loss 1.7759, val loss 1.9397
+step 3000: train loss 1.7372, val loss 1.9070
+step 3500: train loss 1.7065, val loss 1.8634
+step 4000: train loss 1.6880, val loss 1.8585
+step 4500: train loss 1.6598, val loss 1.8382
+step 4999: train loss 1.6533, val loss 1.8244
+
+Yorknow: there?
+
+GLOUCESTER:
+From do in dine, and pursuctianty disgrancce curted
+That than sink
+I doth melf the dawn! ever with to so honour.
+
+FRIAR TAT:
+What, whatt you so set!
+And Is you chome spiege,
+By indeedly, but than? give will gate infarer the prilace from this cown:
+Which, not, he bood chard flould,
+The what you air crown and be should we issurmed
+Which glants to know.
+
+God,
+Mesenger of the giary,
+It gon. Werto at wine time friend.
+Grown me, is shall the glottents,
+Poor have be littles,
+And that clears a dantion
+Bestile this lacke that your dost by blies
+To hear out grace had of like

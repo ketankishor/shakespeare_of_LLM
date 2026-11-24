@@ -1,0 +1,20 @@
+[1/2] Building scratch LocalGPT2 architecture (gpt2)...
+[2/2] Loading open-source 'gpt2' weights...
+Ready! Loaded 124.44 Million open-weight parameters on CPU/GPU.
+
+========================================================================
+  LOCAL GPT-2 (124M) TERMINAL LLM — Built from Scratch in Python
+  Type any prompt below and press Enter (type 'exit' or 'quit' to close)
+========================================================================
+
+You > Artificial intelligence and deep learning have rapidly transformed modern science and everyday life. From diagnosing complex diseases to guiding spacecraft across the solar system, neural networks allow computers to learn directly from patterns in data rather than rigid rules. At the heart of this revolution is
+
+LLM > Artificial intelligence and deep learning have rapidly transformed modern science and everyday life. From diagnosing complex diseases to guiding spacecraft across the solar system, neural networks allow computers to learn directly from patterns in data rather than rigid rules. At the heart of this revolution is a machine learning framework that enables algorithms to predict which areas of information can be used as an anchor for future research, such as brain scans and blood tests. By using neural networks in deep learning simulations, researchers are able to model the world around them without having to spend large amounts or time on artificial intelligence-driven data processing.
+
+The research team at IBM's Watson Centre for Neural Networks and Machine Learning (WNNL) in Cambridge, UK began their work by building an AI with the following goal: to build a computer that would be able "to interpret data from computers" as well. The system was designed by IBM and built on top of Watson's neural network technology, which is based on two-pronged approaches: one called Deep Learning (DNN) and the other called Machine Learning (ML).
+
+[165 tokens generated on CPU in 9.38s]
+
+
+You > exit
+Closing Local GPT-2 session. Goodbye!
